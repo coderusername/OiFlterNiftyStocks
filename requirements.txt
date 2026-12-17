@@ -1,0 +1,2 @@
+# No third-party packages required.
+# fetch_oi_spurts.py uses only the Python standard library (Python 3.13.15 in venv).
